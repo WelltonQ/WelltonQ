@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=5fd5f5&size=35&center=true&vCenter=true&width=1000&lines=Olá,+me+chamo+Wellton;Sou+graduado+em+Engenharia+da+Computação;Desenvolvedor+Full+Stack;Seja+bem+vindo+:%29)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=5fd5f5&size=35&center=true&vCenter=true&width=1000&lines=Olá,+sou+Wellton+Quirino;Sou+Engenheiro+de+Software;Desenvolvedor+Full+Stack+desde+2018;Seja+bem+vindo+:%29)](https://git.io/typing-svg)
 
 <div  align="center"> 
   <div style="display: inline_block"><br>
